@@ -8,5 +8,5 @@
 #
 # pandas stays on 2.x: pandas 3 is not yet fully supported by PySpark 4.2,
 # which warns on every toPandas(). Dependabot ignores pandas major updates.
-pyspark==4.2.0
+pyspark==4.3.0
 pandas==2.3.3
